@@ -1,0 +1,47 @@
+Supplier,Website,Product categories,Local availability (Plett/Knysna/George),Distribution channels,Retail outlets,Contact,Delivery to Plett / notes,Price capture status
+BUCO (Buco Plett / Knysna),https://www.buco.co.za,"Cement, stone, tanks, pipe, fittings, tools, electrical, irrigation",LOCAL – branches in Plettenberg Bay & Knysna,Own stores + online (store-specific pricing),BUCO stores (Western/Eastern Cape),Via website store locator,"Local delivery from Plett branch; online prices vary per store (JoJo 5,250 L R8,654 at checked store)",Prices harvested 1 Nov (data-price-amount; VAT not stated on page)
+Cashbuild,https://www.cashbuild.co.za,"Cement, mesh, rebar, PVC pipe & UG fittings, gutters, tools, cable",REGIONAL – nearest stores George / Knysna area (confirm),Own stores + online,Cashbuild stores nationwide,Via website,Store delivery; online catalogue partly JS-rendered,Prices harvested 1 Nov
+Builders Warehouse / Builders Express,https://www.builders.co.za,"General building, gutters, Terraforce, tanks","LOCAL – Builders Express Knysna (3 Union St, JoJo distributor); Builders Warehouse George",Stores + online (Massmart),"Builders Warehouse, Builders Express, Builders Trade Depot",Via website,Online blocked to scraping (PerimeterX),Few prices (search snippets)
+"Build It (incl. Mercury Build It, Build It DTM)",https://www.buildit.co.za,"Building materials, gutters, LDPE",LOCAL – Build It franchises in Plett/Knysna area (confirm),Franchise stores; some with web shops,Build It franchise network,Via store,Order at local store,Snippet prices
+Leroy Merlin SA,https://leroymerlin.co.za,"Tanks, PVC pipe, controllers, filters, extinguishers",NOT LOCAL – Gauteng stores; online delivery mainly Gauteng,Stores + online,Leroy Merlin Gauteng stores,Via website,Large tanks 'Gauteng delivery only',Product pages fetched 1 Nov (search pages 403)
+Plumblink (B2B),https://www.plumblinkb2b.co.za,"Pipe, fittings, JoJo tanks, gutters, fire hose reels, drainage",REGIONAL – Plumblink George (confirm),Trade counter + B2B online,Plumblink branches nationwide,Via website,Branch delivery/collection,Prices harvested 1 Nov
+Takealot,https://www.takealot.com,"Pumps, tools, filters, controllers, electrical, sensors",National online,Online marketplace,Pickup points incl. Garden Route,Via website,Courier to Plett; consistently pricier than specialists (Spec Scraper),Prices harvested 1 Nov
+Mr Kok Online,https://www.mrkokonline.com,JoJo tanks (full range),Online,Online,—,Via website,Delivery quote needed to Plett,Prices fetched
+JoJo Tanks,https://www.jojo.co.za,"Water tanks, tank fittings, monitors","Via dealers – Builders Express Knysna, BUCO",Manufacturer → dealers,Dealer network,Via website dealer locator,Dealer delivery,Catalogue PDF downloaded
+Moot Sand en Klip,https://mootsandklip.co.za,"Sand, stone",Delivers to Plett (per listing),Online + yard,—,Via website,Bulk delivery,Prices fetched
+DenRon (Plett),—,"Sand, stone, building materials",LOCAL – Plettenberg Bay,Yard,—,044 533 0884 (earlier session),Local delivery,Quote only
+P.I.P.S. Plett,—,"Plumbing, irrigation, pumps","LOCAL – 8 Robberg Rd, Plettenberg Bay",Trade counter,—,044 533 4242 (Spec Scraper Gaps),Local,Quote only
+Sprinklers for Africa (Plett),—,Irrigation,LOCAL – Plettenberg Bay,Trade counter,—,044 533 4928 (Spec Scraper Gaps),Local,Quote only
+Africa Timber & Trade (Plett),—,"Timber, sleepers",LOCAL – Plettenberg Bay,Yard,—,+27 71 140 1191 (Spec Scraper Gaps),Local,No online prices
+Group Markvet (George),https://markvetgroup.co.za,"Pumps (Pedrollo), agri",REGIONAL – George,Stores + online,Markvet stores,Via website,Regional delivery,Spec Scraper
+A&R Boards (Jeffreys Bay),https://www.arboards.co.za,"Building supplies, gutters",REGIONAL – Eastern Cape,Store + online,—,Via website,Regional,Spec Scraper
+Inframat,https://www.inframat.co.za,"Terraforce/Loffelstein, geogrid, slotted drain pipe, gabions",Online (Gauteng/WC),Online,—,Via website,Freight quote,Prices fetched
+Geosynthetics Africa,https://geosynthetics.co.za,"Geogrid, geotextile, drainage pipe",Online,Online,—,Via website,Freight quote,Prices fetched
+Bidim Masters / Kaytech,https://bidimmasters.co.za,Bidim geotextile,Online / Kaytech distributors,Online + distributors,—,Via website,Courier,Price + Kaytech brochures
+Terraforce (licensees),https://www.terraforce.com,Retaining blocks,Licensed manufacturers (Western Cape),Licensees + merchants,"Builders, Cashbuild, Imperial Paving",Via website,Quote via licensee,Brochures downloaded
+Marley Pipe Systems,https://marleypipesystems.co.za,"PVC pipe, gutters, Jenfit fittings, solvent","Via merchants (BUCO, Cashbuild, Plumblink)",Manufacturer → merchants,Merchant network,Via website,Via merchant,7 PDFs downloaded
+Dutton Plastics (DPE),https://www.duttonplastics.co.za,"Plumbing fittings, valves",Via merchants,Manufacturer → merchants,—,Via website,Via merchant,Catalogue downloaded
+SID Manufacturing,https://www.sidmanufacturing.co.za,HDPE/LDPE/uPVC pipe,Online,Online,—,Via website,Freight quote,Prices fetched
+Hurricane Pumps,https://hurricanepumps.co.za,"Borehole pumps, HDPE pipe",Online,Online,—,Via website,Courier,"Prices (ex VAT, grossed up)"
+AfriPumps,https://www.afripumps.co.za,"Pipe, level sensors, pumps",Online,Online,—,Via website,Courier,Prices fetched
+Mainline Irrigation,https://mainlineirrigation.co.za,"Grundfos SQ pumps, irrigation",Online,Online,—,Via website,Courier,Spec Scraper
+M Bond Pumps,https://mbondpumps.co.za,Grundfos pumps,Online,Online,—,Via website,Courier,Spec Scraper – priced ~40–60% above peers
+Aquamart,https://www.aquamart.co.za,"Toro dripline, controllers, rain sensors",Online,Online,—,Via website,Courier,Prices fetched
+H2O Warehouse,https://h2owarehouse.co.za,"Irrigation, filtration, RO, softeners",Online,Online,—,Via website,Courier,Prices fetched
+A&J Plastics,https://ajplastics.co.za,"Irrigation, valves, filter housings",Online,Online,—,Via website,Courier,Prices fetched
+Chamberlain,https://www.chamberlains.co.za,"Hardware, irrigation, PVC pipe, tanks",REGIONAL – Western Cape stores,Stores + online,Chamberlain stores,Via website,Courier,Prices fetched
+Puritech / ReverseOsmosis.co.za / PureWater4Life / Osmotech,https://puritech.co.za,"RO, filter housings, cartridges",Online,Online,—,Via website,Courier,Prices fetched
+Water Company / FernAqua,https://watercompany.co.za,Brackish RO systems,Online,Online,—,Via website,Freight,Snippet prices
+Livestainable,https://livestainable.co.za,"UV, RO, filters",Online,Online,—,Via website,Courier,Site returned HTTP 402 on 1 Nov – snippet prices only
+Key Electric / Livecopper / Ledz / Distrinode / Aspergo,https://keyelectric.co.za,"Cable, isolators, RCDs, SPDs",Online,Online,—,Via website,Courier,Prices fetched
+K.Carrim,https://carrimonline.co.za,"Surfix cable, PVC UG pipe",Online,Online,—,Via website,Courier,Prices fetched
+Toolhome,https://toolhome.co.za,"Fittings, valves, first-flush",Online,Online,—,Via website,Courier,Prices fetched
+Gutter Guard SA,https://www.gutterguard.co.za,"Gutter guard, first-flush",Online,Online,—,Via website,Courier,Prices fetched
+RotoTank,https://www.rototank.co.za,"Tanks, stands, first-flush",Online,Online,—,Via website,Freight,Prices fetched
+Diamond Fire / Ammo Fire / Firstaider / Tactical Distributors,https://diamondfireservice.co.za,"Hose reels, extinguishers",Online,Online,—,Via website,Courier,Prices fetched
+Vulcan Risk Solutions,https://vulcanrisksolutions.com,"WASP kits, roof saturation systems",Western Cape,Online + installer,—,Via website,Installer quote,Prices fetched
+Watericon,https://www.watericon.co.za,Water systems,Quote only,Quote,—,Via website,—,No online prices
+Specialist Plumbers,—,Plumbing,Unreachable,—,—,—,—,Site did not respond
+Rainwater Harvesting SA,rainwaterharvesting.co.za,Rainwater systems,—,—,—,—,—,Domain returned 404
+Plumbers Online,plumbersonline.co.za,Plumbing,"Appears to be a Brakpan business, not a national web shop",—,—,—,—,Timed out
+The Clean Shop,https://cleanshop.co.za,Eco cleaning products (Maintenance Package),LOCAL – Plettenberg Bay maker,Online + local,—,Via website,Courier separate (unmarked),All 19 prices verified 1 Nov
